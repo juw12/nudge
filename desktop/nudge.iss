@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{BFDCFA32-EB9F-5D92-904A-A0D808381D45}
 AppName=NudgeApp
 AppVersion={#AppVersion}
 AppVerName=NudgeApp {#AppVersion}
